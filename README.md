@@ -25,3 +25,7 @@ Open `docs/index.html` to test the result. Commit the source changes and the reb
 ## Credits
 
 [Lilita One](src/lilitaone-LICENSE.txt) and [Noto Sans Sinhala](src/notosanssinhala-LICENSE.txt) are embedded under the SIL Open Font License. The game loads [canvas-confetti](https://github.com/catdad/canvas-confetti) from jsDelivr for celebrations when available and uses CSS particles offline.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). The embedded fonts are licensed separately under the SIL Open Font License (see Credits).
